@@ -42,6 +42,10 @@
     <symbol id="i-flip" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></symbol>
     <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0"/><circle cx="17" cy="9" r="2.8"/><path d="M17 14a5.5 5.5 0 0 1 5 5.5"/></symbol>
     <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14M14 4l4 4-4 4"/><path d="M20 16H6M10 12l-4 4 4 4"/></symbol>
+    <symbol id="i-med" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
+    <symbol id="i-build" viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.5 9a2.5 2 0 0 0-2.5-1.5c-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2A2.5 2 0 0 1 9.5 15M12 6.5v1.5M12 16v1.5"/></symbol>
   </defs>
 </svg>
 
@@ -105,7 +109,8 @@
 
 <section class="slide" id="s4">
   <h2><span class="hb t-green"><svg class="ic"><use href="#i-shield"/></svg></span>What to do when you see a warning</h2>
-  <ol class="steps" id="safe"></ol>
+  <p class="sub">Five steps. Follow them in order.</p>
+  <ol class="steps tline" id="safe"></ol>
   <div class="warn"><p><svg class="ic"><use href="#i-alert"/></svg><strong>Money or a code already gone?</strong> Tell a responsible person at once. Call 1930 or use cybercrime.gov.in. You will not be blamed here.</p></div>
 </section>
 
@@ -114,9 +119,9 @@
   <p class="sub">No single clue proves that media is made by AI.</p>
   <div class="callout task">
     <span class="ci"><svg class="ic"><use href="#i-tap"/></svg></span>
-    <div><strong>Your task</strong><p>Tap all 5 clues.</p></div>
+    <div><strong>Your task</strong><p>Flip all 5 clue cards. Each one is not proof on its own.</p></div>
   </div>
-  <div class="tr" id="clues"></div>
+  <div class="flips" id="clues"></div>
   <div class="callout tip">
     <span class="ci"><svg class="ic"><use href="#i-check"/></svg></span>
     <div><strong>What to do instead</strong><p>Put the clues together. Check through a second channel, such as a number you already have. For serious matters, never decide from how it looks or sounds.</p></div>
@@ -128,10 +133,21 @@
   <p class="sub">An AI answer can sound sure and still be wrong.</p>
   <div class="callout task">
     <span class="ci"><svg class="ic"><use href="#i-tap"/></svg></span>
-    <div><strong>Your task</strong><p>Tap all 5 areas.</p></div>
+    <div><strong>Your task</strong><p>Flip all 5 area cards to see the rule.</p></div>
   </div>
-  <div class="tr" id="areas"></div>
-  <div class="box"><h3><svg class="ic"><use href="#i-wrench"/></svg> A workshop example (made up)</h3><p>An AI summary says a worn part can be used again. Arun, a trainee, does not argue and does not test it. He stops, keeps the part and record aside, and tells his supervisor.</p></div>
+  <div class="flips" id="areas"></div>
+  <div class="story">
+    <h3><svg class="ic"><use href="#i-wrench"/></svg> A workshop example (made up)</h3>
+    <div class="sflow">
+      <div class="sf t-amber"><span class="ri"><svg class="ic"><use href="#i-doc"/></svg></span><b>AI summary</b><span>"The worn part can be used again."</span></div>
+      <svg class="carr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      <div class="sf t-red"><span class="ri"><svg class="ic"><use href="#i-x"/></svg></span><b>Arun stops</b><span>No arguing. No testing.</span></div>
+      <svg class="carr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      <div class="sf t-blue"><span class="ri"><svg class="ic"><use href="#i-lock"/></svg></span><b>Sets aside</b><span>The part and the record.</span></div>
+      <svg class="carr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      <div class="sf t-green"><span class="ri"><svg class="ic"><use href="#i-expert"/></svg></span><b>Tells supervisor</b><span>A qualified person.</span></div>
+    </div>
+  </div>
 </section>
 
 <section class="slide" id="s7" data-gate="persp">
